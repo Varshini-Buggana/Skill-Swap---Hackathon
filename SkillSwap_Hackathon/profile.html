@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SkillSwap | Your Skills</title>
+  <link rel="icon" href="images/favicon.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>Skill Swap</header>
+  <main>
+    <div class="container">
+    <h1>👩‍🎓 Your Skill Profile</h1>
+    <p class="tagline">Tell us what you know and what you want to learn!</p>
+
+    <form id="skillForm">
+      <label for="haveSkill">I can teach 💡</label><br />
+      <select id="haveSkill" required>
+        <option value="">-- Select a Skill --</option>
+        <option value="Python">Python</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Graphic Design">Graphic Design</option>
+        <option value="Video Editing">Video Editing</option>
+        <option value="Public Speaking">Public Speaking</option>
+        <option value="Drawing">Drawing</option>
+      </select><br><br>
+
+      <label for="wantSkill">I want to learn 📚</label><br />
+      <select id="wantSkill" required>
+        <option value="">-- Select a Skill --</option>
+        <option value="Python">Python</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Graphic Design">Graphic Design</option>
+        <option value="Video Editing">Video Editing</option>
+        <option value="Public Speaking">Public Speaking</option>
+        <option value="Drawing">Drawing</option>
+      </select><br><br>
+
+      <button type="submit" class="start-btn">🔍 Find Match</button>
+    </form>
+  </div>
+  </main>
+  <footer>
+      <p>© 2025 SkillSwap. All Rights Reserved.</p>
+    </footer>
+  </div>
+  <script src="js/main.js">
+    const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+if (currentUser) {
+  document.getElementById("welcome").innerText = `Welcome, ${currentUser.name}`;
+  // You can show their skills, allow updates, etc.
+}
+
+  </script>
+</body>
+</html>

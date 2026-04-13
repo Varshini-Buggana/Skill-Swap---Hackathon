@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SkillSwap | Dashboard</title>
+  <link rel="icon" href="images/favicon.png" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>Skill Swap</header>
+  <main>
+    <div class="container">
+    <h1>📊 SkillSwap Dashboard</h1>
+    <p class="tagline">Here's your journey summary 💫</p>
+
+    <div class="dashboard-box">
+      <p>🧠 You taught: <strong id="taughtSkill"></strong></p>
+      <p>📚 You learned: <strong id="learnedSkill"></strong></p>
+      <p>📅 Session: <strong id="scheduledSession"></strong></p>
+
+      <hr><br>
+
+      <h2>🙏 Thank you for using SkillSwap!</h2>
+    <p>How was your experience?</p>
+
+    <label for="appRating">Rate this app:</label>
+    <select id="appRating">
+        <option value="">Select</option>
+        <option value="1">⭐</option>
+        <option value="2">⭐⭐</option>
+        <option value="3">⭐⭐⭐</option>
+        <option value="4">⭐⭐⭐⭐</option>
+        <option value="5">⭐⭐⭐⭐⭐</option>
+    </select>
+
+    <button onclick="submitAppRating()">Submit Rating</button>
+
+    <div id="ratingMessage" style="margin-top: 10px; font-weight: bold; color: green; display: none;"></div>
+    </div>
+  </div>
+  </main>
+    <footer>
+      <p>© 2025 SkillSwap. All Rights Reserved.</p>
+    </footer>
+  </div>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

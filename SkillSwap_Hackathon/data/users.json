@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Aarav",
+    "hasSkill": "Python",
+    "wantsSkill": "Graphic Design"
+  },
+  {
+    "name": "Diya",
+    "hasSkill": "Graphic Design",
+    "wantsSkill": "Python"
+  },
+  {
+    "name": "Kabir",
+    "hasSkill": "Web Development",
+    "wantsSkill": "Drawing"
+  },
+  {
+    "name": "Ananya",
+    "hasSkill": "Public Speaking",
+    "wantsSkill": "Web Development"
+  },
+  {
+    "name": "Riya",
+    "hasSkill": "Drawing",
+    "wantsSkill": "Video Editing"
+  }
+]
